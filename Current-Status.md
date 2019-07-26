@@ -7,5 +7,6 @@ Also see the `drafting` branch for in-progress commits 😄
 - Compiler Flags types
 
 # In Progress
-- Parser -- Might want to switch to `MegaParsec`, thoughts?
-- Lexer needs a state-sensitivity upgrade to behave differently under certain compiler flags, e.g. `-XMagicHash`
+- Parser -- _not_ using megaparsec as custom token streams seem broken.
+- Rolling custom error pretty-printer for parsec
+- Lexer needs predicates to behave differently under certain flags, e.g. `-XMagicHash`
